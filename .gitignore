@@ -5,9 +5,11 @@
 # Salesforce cache
 .sf/
 .sfdx/
+node_modules/
 .localdevserver/
 deploy-options.json
 .localdev
+.DS_Store
 
 # LWC VSCode autocomplete
 **/lwc/jsconfig.json
