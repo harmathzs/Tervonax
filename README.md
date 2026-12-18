@@ -6,8 +6,9 @@ A collection of Salesforce development projects, experiments, and reusable solut
 
 | Directory | Description |
 |---|---|
-| `playground/` | Experimental development environment for testing ideas, features, and technical solutions. |
-| `tervonax-dev/` | Main development environment containing selected, refined, and demonstrable Salesforce solutions. |
+| `playground/` | Salesforce DX project for Trailhead exercises and experimental development. |
+| `dev/` | Main Salesforce DX project containing the Tervonax CRM implementation. |
+| `web-app/` | Public Tervonax Group portfolio website built with Vite and React. |
 
 ## Technologies
 
@@ -23,7 +24,7 @@ A collection of Salesforce development projects, experiments, and reusable solut
 
 This repository serves as a personal Salesforce development portfolio.
 
-The Playground is used for experimentation and learning, while the Tervonax Dev project contains solutions intended for further development, documentation, and demonstration.
+The `playground/` project is used for experimentation and learning, while `dev/` contains the authoritative Tervonax CRM implementation. The `web-app/` project presents the public portfolio website.
 
 ## License
 

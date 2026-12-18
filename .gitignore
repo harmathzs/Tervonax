@@ -39,3 +39,6 @@ sfca_results.json
 
 # Local environment variables
 .env
+
+# modules
+*-lock.json
